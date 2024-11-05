@@ -1,1 +1,1 @@
-Welcome to the Ratna-Professional-Seminar-Project wiki!
+Welcome to the Professional-Seminar-Project wiki!
